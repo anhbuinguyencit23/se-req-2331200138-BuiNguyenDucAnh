@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:23:03.200Z",
+  "savedAt": "2026-11-28T06:23:41.014Z",
   "groups": [
     {
       "id": "7b0056b3-de44-4548-926d-fccb851eff6a",
@@ -22,6 +22,16 @@
       "id": "387c6665-8277-4945-9e28-56afe8da40ca",
       "title": "US001: University .edu Email Verification",
       "description": "As a Student, I want to register and verify my account using my .edu email address, so that the marketplace stays exclusive to campus members.\nAcceptance Criteria:\n- Pass: Completing .edu email OTP verification activates the account.\n- Fail: Attempting to register with a non-.edu email (e.g., @gmail.com) is rejected.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "575bb8f5-cc3c-4a9d-8df9-f5350dc10801",
+      "title": "US002: Safe Exchange Zone Selection Before Chat",
+      "description": "As a Student, I want to select a Campus Police-approved Safe Exchange Zone before messaging a seller or buyer, so that physical meetups are safe.\nAcceptance Criteria:\n- Pass: Selecting a Safe Exchange Zone (e.g., Library Lobby) unlocks the chat input.\n- Fail: Chat messaging remains disabled until a Safe Exchange Zone is chosen.",
       "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
       "status": "todo",
       "type": "User Story",
