@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:08:00.438Z",
+  "savedAt": "2026-11-28T06:08:46.829Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -32,6 +32,16 @@
       "id": "560ca4d9-e5bd-46b7-8434-a2926bbd8272",
       "title": "US002: Drag-and-Drop Calendar Scheduling",
       "description": "As a Student, I want to drag and drop courses onto a weekly calendar, so that I can visually check if my classes fit together.\nAcceptance Criteria:\n- Pass: Dragging a course onto the calendar displays its exact time blocks.\n- Fail: Overlapping class times are immediately flagged as a schedule conflict.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "dd164a7a-00b5-40c3-bf24-399c11bc80a1",
+      "title": "US003: Early Morning 8:00 AM Class Warning",
+      "description": "As a Student, I want the app to warn me when I choose a class starting at 8:00 AM, so that I do not oversleep.\nAcceptance Criteria:\n- Pass: Selecting an 8:00 AM section triggers a visible confirmation warning.\n- Pass: Classes starting after 8:00 AM do not trigger the warning.",
       "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
       "status": "todo",
       "type": "User Story",
