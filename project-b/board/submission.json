@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:23:41.014Z",
+  "savedAt": "2026-11-28T06:24:17.432Z",
   "groups": [
     {
       "id": "7b0056b3-de44-4548-926d-fccb851eff6a",
@@ -32,6 +32,16 @@
       "id": "575bb8f5-cc3c-4a9d-8df9-f5350dc10801",
       "title": "US002: Safe Exchange Zone Selection Before Chat",
       "description": "As a Student, I want to select a Campus Police-approved Safe Exchange Zone before messaging a seller or buyer, so that physical meetups are safe.\nAcceptance Criteria:\n- Pass: Selecting a Safe Exchange Zone (e.g., Library Lobby) unlocks the chat input.\n- Fail: Chat messaging remains disabled until a Safe Exchange Zone is chosen.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "6be3d208-112d-4096-a658-4f701df02574",
+      "title": "US003: Textbook Barcode ISBN Scanner",
+      "description": "As a Student, I want to scan a textbook's barcode with my phone camera, so that ISBN and title are auto-filled without manual typing.\nAcceptance Criteria:\n- Pass: Scanning a valid textbook ISBN barcode populates title and author automatically.\n- Fail: Unrecognized barcodes display a fallback prompt for manual entry.",
       "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
       "status": "todo",
       "type": "User Story",
