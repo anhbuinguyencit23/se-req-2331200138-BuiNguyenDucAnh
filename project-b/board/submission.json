@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:24:52.947Z",
+  "savedAt": "2026-11-28T06:25:32.156Z",
   "groups": [
     {
       "id": "7b0056b3-de44-4548-926d-fccb851eff6a",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "6935aa9b-5a4e-4062-9e02-af63ab962d4f",
+      "title": "US005: Manage Safe Exchange Zones and Club Fees",
+      "description": "As an Administrator/Staff (Student Union/Campus Police), I want to manage approved Safe Exchange Zones and optional listing promotion fees, so that safety and club funding are maintained legally.\nAcceptance Criteria:\n- Pass: Admin can add or update campus Safe Exchange Zones on the map list.\n- Pass: No peer-to-peer item payment funds are processed through the app.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
