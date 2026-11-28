@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:25:32.156Z",
+  "savedAt": "2026-11-28T06:27:01.501Z",
   "groups": [
     {
       "id": "7b0056b3-de44-4548-926d-fccb851eff6a",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "7aeaeaa0-5386-4e1e-b1e1-433f86a369e5",
+      "title": "NFR Epic 1: Security & Privacy: Restrict account registration strictly to verified",
+      "description": "Security & Privacy: Restrict account registration strictly to verified university .edu email addresses and mask personal contact details until a Safe Exchange Zone is selected.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "1006a50d-3e02-4a7c-8b86-10eeb3211d7c",
+      "title": "NFR Epic 2: Legal & Compliance: Ensure zero financial payment data or bank credent",
+      "description": "Legal & Compliance: Ensure zero financial payment data or bank credentials are processed or stored by the application in compliance with university legal policy.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "44cbbfa5-c13c-4b64-a640-61422201ac17",
+      "title": "NFR Epic 3: Usability & Performance: Barcode ISBN scanning via phone camera must r",
+      "description": "Usability & Performance: Barcode ISBN scanning via phone camera must recognize textbook metadata and auto-fill listing fields within 2 seconds.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
