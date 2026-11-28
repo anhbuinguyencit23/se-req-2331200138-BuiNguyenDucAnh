@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:04:21.301Z",
+  "savedAt": "2026-11-28T06:06:30.503Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "a7bb89fb-4b58-485f-8df5-360495e12460",
+      "title": "US001: Automated Prerequisite Validation",
+      "description": "As a Student, I want the system to block me from adding courses whose prerequisites I have not completed, so that I avoid invalid registrations.\nAcceptance Criteria:\n- Pass: Adding a course with completed prerequisites succeeds.\n- Fail: Adding Course B without completing Course A is blocked with an error naming the missing prerequisite.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "Vague Requirement: \"The course catalog is ugly.\" (Focus Group - Freshmen).\nWhy it is vague: \"Ugly\" is purely subjective and lacks measurable UI/UX acceptance criteria. It does not specify what makes the current catalog difficult to use (e.g., lack of search filters, poor layout, or excessive clicks), making it impossible to verify when the redesign is complete.",
     "ambiguity2": "Vague Requirement: \"Also, I want to be able to override the system manually if a student has special permission.\" (Head of Advising).\nWhy it is vague: \"Special permission\" is undefined and lacks clear rules or boundaries. It does not specify which advisor roles can override, what valid proof is required, or whether overrides bypass prerequisites only or also class capacity limits.",
