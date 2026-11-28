@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:06:30.503Z",
+  "savedAt": "2026-11-28T06:08:00.438Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -22,6 +22,16 @@
       "id": "a7bb89fb-4b58-485f-8df5-360495e12460",
       "title": "US001: Automated Prerequisite Validation",
       "description": "As a Student, I want the system to block me from adding courses whose prerequisites I have not completed, so that I avoid invalid registrations.\nAcceptance Criteria:\n- Pass: Adding a course with completed prerequisites succeeds.\n- Fail: Adding Course B without completing Course A is blocked with an error naming the missing prerequisite.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "560ca4d9-e5bd-46b7-8434-a2926bbd8272",
+      "title": "US002: Drag-and-Drop Calendar Scheduling",
+      "description": "As a Student, I want to drag and drop courses onto a weekly calendar, so that I can visually check if my classes fit together.\nAcceptance Criteria:\n- Pass: Dragging a course onto the calendar displays its exact time blocks.\n- Fail: Overlapping class times are immediately flagged as a schedule conflict.",
       "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
       "status": "todo",
       "type": "User Story",
