@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:24:17.432Z",
+  "savedAt": "2026-11-28T06:24:52.947Z",
   "groups": [
     {
       "id": "7b0056b3-de44-4548-926d-fccb851eff6a",
@@ -42,6 +42,16 @@
       "id": "6be3d208-112d-4096-a658-4f701df02574",
       "title": "US003: Textbook Barcode ISBN Scanner",
       "description": "As a Student, I want to scan a textbook's barcode with my phone camera, so that ISBN and title are auto-filled without manual typing.\nAcceptance Criteria:\n- Pass: Scanning a valid textbook ISBN barcode populates title and author automatically.\n- Fail: Unrecognized barcodes display a fallback prompt for manual entry.",
+      "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "f6a35d56-efdf-4a1c-a12c-25247aa2b604",
+      "title": "US004: Fixed-Price and Auction Listings",
+      "description": "As a Student, I want to list items with either a fixed price or an auction timer, so that I can maximize value for high-demand items.\nAcceptance Criteria:\n- Pass: Auction listings accept higher bids until the countdown timer expires.\n- Fail: Bids lower than or equal to the current highest bid are rejected.",
       "groupId": "47aab010-e124-4222-ada7-bfc7ce149996",
       "status": "todo",
       "type": "User Story",
