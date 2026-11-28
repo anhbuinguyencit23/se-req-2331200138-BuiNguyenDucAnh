@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:29:25.643Z",
+  "savedAt": "2026-11-28T06:29:58.733Z",
   "groups": [
     {
       "id": "59e2332a-7a60-4564-b243-63d2401f9d23",
@@ -22,8 +22,8 @@
     "ambiguity1": "Vague Requirement: \"The kitchen needs a screen that shows orders as they come in.\" (Cafeteria Manager).\nWhy it is vague: It does not specify order sorting rules (FIFO vs priority), status transitions (e.g., Preparing, Ready for Pickup), audio/visual alerts for new orders, or how long completed orders stay visible.",
     "ambiguity2": "Vague Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\" (Chef).\nWhy it is vague: \"Instantly\" lacks a measurable latency target (e.g., <2 seconds) and does not specify what happens to students who already have that item in their active cart or are mid-checkout when it sells out.",
     "conflictSolution": "Conflict: The Cafeteria Manager wants to eliminate 20-minute lunch rush queues via mobile pre-ordering, while Marketing wants to blast a discount push notification at 11:30 AM (peak lunch rush), which would cause a sudden order surge and overwhelm the kitchen.\nProposed Solution: Schedule promotional push notifications for off-peak windows (e.g., 10:45 AM early lunch or 1:15 PM late lunch) and implement order throttling (pickup time slots with per-10-minute capacity caps) so mobile orders flatten the queue instead of spiking it.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Reliability & Offline Resilience: The Kitchen Display System (KDS) must cache active orders locally and operate offline for at least 10 minutes without crashing during Wi-Fi drops, syncing automatically upon reconnection.",
+    "nfr2": "Safety & Data Integrity: Allergen filtering must strictly hide 100% of matching allergen items from the UI and prevent backend checkout if an allergen conflict exists.",
+    "nfr3": "Performance & Real-time Sync: Marking an item as \"Sold Out\" on the KDS must propagate to all student mobile menus within 2 seconds."
   }
 }
