@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:01:33.067Z",
+  "savedAt": "2026-11-28T06:03:22.560Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -21,7 +21,7 @@
   "analysis": {
     "ambiguity1": "Vague Requirement: \"The course catalog is ugly.\" (Focus Group - Freshmen).\nWhy it is vague: \"Ugly\" is purely subjective and lacks measurable UI/UX acceptance criteria. It does not specify what makes the current catalog difficult to use (e.g., lack of search filters, poor layout, or excessive clicks), making it impossible to verify when the redesign is complete.",
     "ambiguity2": "Vague Requirement: \"Also, I want to be able to override the system manually if a student has special permission.\" (Head of Advising).\nWhy it is vague: \"Special permission\" is undefined and lacks clear rules or boundaries. It does not specify which advisor roles can override, what valid proof is required, or whether overrides bypass prerequisites only or also class capacity limits.",
-    "conflictSolution": "",
+    "conflictSolution": "Conflict: The Registrar requires blocking full classes using live seat counts, while the Head of Advising wants students to plan 4-year roadmaps ahead when future capacities do not exist yet.\nProposed Solution: Split planning into two modes: (1) Long-Term Roadmap Mode (future terms) validates prerequisites without checking live seat counts; (2) Active Registration Mode (current term) enforces real-time seat availability from the Registrar database unless an advisor issues a logged override.",
     "nfr1": "",
     "nfr2": "",
     "nfr3": ""
