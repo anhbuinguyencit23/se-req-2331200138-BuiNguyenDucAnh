@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:33:35.617Z",
+  "savedAt": "2026-11-28T06:34:02.557Z",
   "groups": [
     {
       "id": "59e2332a-7a60-4564-b243-63d2401f9d23",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "11f034e2-4316-4a56-b6f8-c7d7df012fc3",
+      "title": "NFR Epic 1: Reliability & Offline Resilience: The Kitchen Display System (KDS) mus",
+      "description": "Reliability & Offline Resilience: The Kitchen Display System (KDS) must cache active orders locally and operate offline for at least 10 minutes without crashing during Wi-Fi drops, syncing automatically upon reconnection.",
+      "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "fbbf27cf-f50a-4e44-955c-c9718f1729f1",
+      "title": "NFR Epic 2: Safety & Data Integrity: Allergen filtering must strictly hide 100% of",
+      "description": "Safety & Data Integrity: Allergen filtering must strictly hide 100% of matching allergen items from the UI and prevent backend checkout if an allergen conflict exists.",
+      "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "3cc1b070-ecc6-4b04-9091-560eb8f8e93c",
+      "title": "NFR Epic 3: Performance & Real-time Sync: Marking an item as \"Sold Out\" on the KDS",
+      "description": "Performance & Real-time Sync: Marking an item as \"Sold Out\" on the KDS must propagate to all student mobile menus within 2 seconds.",
+      "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
