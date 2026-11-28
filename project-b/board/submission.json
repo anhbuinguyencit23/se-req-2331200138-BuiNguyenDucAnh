@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:20:24.764Z",
+  "savedAt": "2026-11-28T06:21:05.576Z",
   "groups": [
     {
       "id": "7b0056b3-de44-4548-926d-fccb851eff6a",
@@ -22,8 +22,8 @@
     "ambiguity1": "Vague Requirement: \"The app should force users to select a safe zone before they can chat.\" (Campus Police).\nWhy it is vague: It does not define what happens if users want to change the meetup location later, whether custom campus locations are allowed, or how the system enforces or verifies that the physical exchange actually occurs in that zone.",
     "ambiguity2": "Vague Requirement: \"Only people with a valid '.edu' email address can create an account.\" (Student Union President).\nWhy it is vague: \"Valid .edu email\" does not specify whether any university's .edu domain is accepted or only this specific university's domain, nor does it define the verification mechanism (e.g., OTP link) or handle graduated alumni whose .edu accounts remain active.",
     "conflictSolution": "Conflict: University Legal prohibits the app from processing payments (requiring cash/Venmo), whereas the Student Union wants to collect a 2% transaction fee on sales.\nProposed Solution: Keep item payments strictly peer-to-peer (cash/Venmo) outside the app so the university never holds escrow funds. Instead of taking a 2% cut per sale, charge sellers a small flat listing fee or optional \"Featured Listing\" boost fee paid directly to the Student Union club account via an approved campus payment portal.",
-    "nfr1": "",
-    "nfr2": "",
-    "nfr3": ""
+    "nfr1": "Security & Privacy: Restrict account registration strictly to verified university .edu email addresses and mask personal contact details until a Safe Exchange Zone is selected.",
+    "nfr2": "Legal & Compliance: Ensure zero financial payment data or bank credentials are processed or stored by the application in compliance with university legal policy.",
+    "nfr3": "Usability & Performance: Barcode ISBN scanning via phone camera must recognize textbook metadata and auto-fill listing fields within 2 seconds."
   }
 }
