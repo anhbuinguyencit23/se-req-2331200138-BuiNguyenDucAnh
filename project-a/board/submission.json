@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T05:56:43.599Z",
+  "groups": [
+    {
+      "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "fcc8109d-1316-4f33-8048-6bb1e64e80dc",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Vague Requirement: \"The course catalog is ugly.\" (Focus Group - Freshmen).\nWhy it is vague: \"Ugly\" is purely subjective and lacks measurable UI/UX acceptance criteria. It does not specify what makes the current catalog difficult to use (e.g., lack of search filters, poor layout, or excessive clicks), making it impossible to verify when the redesign is complete.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
