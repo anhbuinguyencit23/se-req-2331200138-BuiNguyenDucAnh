@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:10:18.153Z",
+  "savedAt": "2026-11-28T06:14:43.746Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -67,6 +67,36 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Administrator/Staff"
+    },
+    {
+      "id": "3a51a238-616f-4d7a-9649-56b897e65e2d",
+      "title": "NFR Epic 1: Security: Enforce strict role-based access control (RBAC) so students ",
+      "description": "Security: Enforce strict role-based access control (RBAC) so students can only view and edit their own schedules and cannot access other students' records.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "e288abd8-7a79-4218-b623-f23ebde5a4d7",
+      "title": "NFR Epic 2: Auditability: Immutably log every manual prerequisite override by an a",
+      "description": "Auditability: Immutably log every manual prerequisite override by an advisor with timestamp, advisor ID, student ID, course ID, and justification reason.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
+    },
+    {
+      "id": "9fee9fc6-0282-4b68-bf69-c757470bdede",
+      "title": "NFR Epic 3: Usability: The drag-and-drop calendar must respond within 200ms and im",
+      "description": "Usability: The drag-and-drop calendar must respond within 200ms and immediately highlight schedule conflicts and 8:00 AM early-class warnings.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "Epic",
+      "priority": "Medium",
+      "owner": ""
     }
   ],
   "analysis": {
