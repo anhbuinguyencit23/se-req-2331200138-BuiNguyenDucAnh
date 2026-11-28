@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:08:46.829Z",
+  "savedAt": "2026-11-28T06:09:23.513Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -42,6 +42,16 @@
       "id": "dd164a7a-00b5-40c3-bf24-399c11bc80a1",
       "title": "US003: Early Morning 8:00 AM Class Warning",
       "description": "As a Student, I want the app to warn me when I choose a class starting at 8:00 AM, so that I do not oversleep.\nAcceptance Criteria:\n- Pass: Selecting an 8:00 AM section triggers a visible confirmation warning.\n- Pass: Classes starting after 8:00 AM do not trigger the warning.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "371769a5-d3d2-454f-b37d-6eada9de1137",
+      "title": "US004: Multi-Year Roadmap vs Live Capacity",
+      "description": "As a Student, I want to plan 4 years ahead while being blocked from full classes in the current term, so that I can map my degree realistically.\nAcceptance Criteria:\n- Pass: Future semesters allow adding planned courses without live seat checks.\n- Fail: Current term blocks adding any section with 0 available seats.",
       "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
       "status": "todo",
       "type": "User Story",
