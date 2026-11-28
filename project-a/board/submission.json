@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:09:23.513Z",
+  "savedAt": "2026-11-28T06:10:18.153Z",
   "groups": [
     {
       "id": "785888a1-9024-4676-b458-00aaf0c8bd32",
@@ -57,6 +57,16 @@
       "type": "User Story",
       "priority": "Medium",
       "owner": "Student"
+    },
+    {
+      "id": "d0033160-dd97-4f90-b995-8921d0470118",
+      "title": "US005: Manual Prerequisite Override with Audit Log",
+      "description": "As an Administrator/Staff (Advisor), I want to manually override a prerequisite block for a student with special permission, so that exceptions are resolved without email chains.\nAcceptance Criteria:\n- Pass: Advisor enters a reason and overrides a prerequisite block for a student.\n- Pass: Every override automatically writes an immutable record to the audit log.",
+      "groupId": "5d61f334-5910-4ad6-af39-2159ab211ac8",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator/Staff"
     }
   ],
   "analysis": {
