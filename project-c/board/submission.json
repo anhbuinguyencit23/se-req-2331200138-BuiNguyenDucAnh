@@ -1,0 +1,29 @@
+{
+  "savedAt": "2026-11-28T06:28:23.134Z",
+  "groups": [
+    {
+      "id": "59e2332a-7a60-4564-b243-63d2401f9d23",
+      "name": "Blockers",
+      "color": "#2563eb"
+    },
+    {
+      "id": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "name": "Standard Work",
+      "color": "#059669"
+    },
+    {
+      "id": "d2a7b03d-91eb-4e19-9e01-739ad03f9bd7",
+      "name": "Minors",
+      "color": "#d97706"
+    }
+  ],
+  "tickets": [],
+  "analysis": {
+    "ambiguity1": "Vague Requirement: \"The kitchen needs a screen that shows orders as they come in.\" (Cafeteria Manager).\nWhy it is vague: It does not specify order sorting rules (FIFO vs priority), status transitions (e.g., Preparing, Ready for Pickup), audio/visual alerts for new orders, or how long completed orders stay visible.",
+    "ambiguity2": "",
+    "conflictSolution": "",
+    "nfr1": "",
+    "nfr2": "",
+    "nfr3": ""
+  }
+}
