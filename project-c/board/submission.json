@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:29:58.733Z",
+  "savedAt": "2026-11-28T06:30:48.272Z",
   "groups": [
     {
       "id": "59e2332a-7a60-4564-b243-63d2401f9d23",
@@ -17,7 +17,18 @@
       "color": "#d97706"
     }
   ],
-  "tickets": [],
+  "tickets": [
+    {
+      "id": "482dfe4b-3849-476f-b37c-a6ad9404963a",
+      "title": "US001: Mobile Food Pre-Ordering",
+      "description": "As a Student, I want to order cafeteria food on my phone while walking from class, so that I can skip the 20-minute lunch line.\nAcceptance Criteria:\n- Pass: Submitting a valid order generates a pickup number and sends it to the kitchen screen.\n- Fail: Placing an order outside cafeteria operating hours is blocked.",
+      "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    }
+  ],
   "analysis": {
     "ambiguity1": "Vague Requirement: \"The kitchen needs a screen that shows orders as they come in.\" (Cafeteria Manager).\nWhy it is vague: It does not specify order sorting rules (FIFO vs priority), status transitions (e.g., Preparing, Ready for Pickup), audio/visual alerts for new orders, or how long completed orders stay visible.",
     "ambiguity2": "Vague Requirement: \"I need to be able to mark an item as 'Sold Out' instantly.\" (Chef).\nWhy it is vague: \"Instantly\" lacks a measurable latency target (e.g., <2 seconds) and does not specify what happens to students who already have that item in their active cart or are mid-checkout when it sells out.",
