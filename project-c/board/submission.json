@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:31:43.285Z",
+  "savedAt": "2026-11-28T06:32:31.452Z",
   "groups": [
     {
       "id": "59e2332a-7a60-4564-b243-63d2401f9d23",
@@ -32,6 +32,16 @@
       "id": "b47fb41f-1400-428f-bd2a-f313e336381b",
       "title": "US002: Strict Allergen Menu Filtering",
       "description": "As a Student with a nut allergy, I want to filter the menu with 'No Peanuts' so that peanut items are completely hidden from my screen.\nAcceptance Criteria:\n- Pass: Checking \"No Peanuts\" hides peanut butter cookies completely from the menu view.\n- Pass: Unchecking the filter restores the full menu list.",
+      "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Student"
+    },
+    {
+      "id": "80cb9afd-70ce-47c4-9e04-dde28a791423",
+      "title": "US003: Off-Peak Promotional Push Notifications",
+      "description": "As a Student, I want to receive push notifications for daily special discounts during off-peak lunch times, so that I save money and avoid crowds.\nAcceptance Criteria:\n- Pass: Opted-in students receive the daily special notification at the scheduled off-peak time.\n- Pass: Tapping the notification opens the discounted menu item directly.",
       "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
       "status": "todo",
       "type": "User Story",
