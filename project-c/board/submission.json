@@ -1,5 +1,5 @@
 {
-  "savedAt": "2026-11-28T06:33:04.154Z",
+  "savedAt": "2026-11-28T06:33:35.617Z",
   "groups": [
     {
       "id": "59e2332a-7a60-4564-b243-63d2401f9d23",
@@ -52,6 +52,16 @@
       "id": "dd1e9c28-5d8b-4619-95db-2a08bf889ed1",
       "title": "US004: Real-Time Kitchen Order Queue Display",
       "description": "As an Administrator/Staff (Kitchen Staff), I want incoming mobile orders to appear automatically on the kitchen screen, so that we can prepare food efficiently.\nAcceptance Criteria:\n- Pass: New mobile orders appear on the kitchen display within 2 seconds.\n- Pass: Kitchen staff can tap an order to mark its status as Ready for Pickup.",
+      "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
+      "status": "todo",
+      "type": "User Story",
+      "priority": "Medium",
+      "owner": "Administrator/Staff"
+    },
+    {
+      "id": "2d937251-bd2b-42a4-9884-abbb707935ff",
+      "title": "US005: One-Tap Sold Out Toggle",
+      "description": "As an Administrator/Staff (Chef), I want to mark an item as 'Sold Out' with one tap, so that students stop ordering out-of-stock items immediately.\nAcceptance Criteria:\n- Pass: Tapping \"Sold Out\" disables ordering that item on the student app within 2 seconds.\n- Fail: Attempting to checkout an item that just sold out fails gracefully with a notification.",
       "groupId": "14046303-b500-4dde-a965-1fabeb2519d4",
       "status": "todo",
       "type": "User Story",
